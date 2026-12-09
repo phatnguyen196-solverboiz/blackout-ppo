@@ -1,0 +1,5185 @@
+{
+  "schema_version": 1,
+  "training_seeds": [
+    41,
+    73,
+    107
+  ],
+  "training": {
+    "forecast": {
+      "107": {
+        "config": {
+          "updates": 75,
+          "environments": 48,
+          "horizon": 32,
+          "epochs": 3,
+          "minibatch": 384,
+          "learning_rate": 0.00055,
+          "gamma": 0.98,
+          "trace_decay": 0.95,
+          "clip": 0.2,
+          "entropy_weight": 0.012,
+          "value_weight": 0.35
+        },
+        "history": [
+          {
+            "update": 0,
+            "dev_mean_return": -13.711308889091015
+          },
+          {
+            "update": 1,
+            "approx_kl": 0.00020695768762379885,
+            "clip_fraction": 0.0,
+            "entropy": 0.41251444816589355,
+            "dev_mean_return": -15.980200837055841
+          },
+          {
+            "update": 15,
+            "approx_kl": 0.00035928128636442125,
+            "clip_fraction": 0.0,
+            "entropy": 0.22946012020111084,
+            "dev_mean_return": 17.317912335197132
+          },
+          {
+            "update": 30,
+            "approx_kl": 0.00016809470253065228,
+            "clip_fraction": 0.0,
+            "entropy": 0.2157800942659378,
+            "dev_mean_return": 25.043259752293427
+          },
+          {
+            "update": 45,
+            "approx_kl": 0.0002205716009484604,
+            "clip_fraction": 0.00021701389050576836,
+            "entropy": 0.1848377138376236,
+            "dev_mean_return": 26.030245445668697
+          },
+          {
+            "update": 60,
+            "approx_kl": 0.00013779404980596155,
+            "clip_fraction": 0.0,
+            "entropy": 0.20106817781925201,
+            "dev_mean_return": 27.041449594000976
+          },
+          {
+            "update": 75,
+            "approx_kl": 0.0001792746625142172,
+            "clip_fraction": 0.00021701389050576836,
+            "entropy": 0.15260781347751617,
+            "dev_mean_return": 26.344043071071308
+          }
+        ]
+      },
+      "41": {
+        "config": {
+          "updates": 75,
+          "environments": 48,
+          "horizon": 32,
+          "epochs": 3,
+          "minibatch": 384,
+          "learning_rate": 0.00055,
+          "gamma": 0.98,
+          "trace_decay": 0.95,
+          "clip": 0.2,
+          "entropy_weight": 0.012,
+          "value_weight": 0.35
+        },
+        "history": [
+          {
+            "update": 0,
+            "dev_mean_return": -37.02697526415189
+          },
+          {
+            "update": 1,
+            "approx_kl": 0.00016959365166258067,
+            "clip_fraction": 0.0,
+            "entropy": 0.4073910713195801,
+            "dev_mean_return": -18.01309472322464
+          },
+          {
+            "update": 15,
+            "approx_kl": 0.00015724787954241037,
+            "clip_fraction": 0.0,
+            "entropy": 0.2273583859205246,
+            "dev_mean_return": 11.428070696691671
+          },
+          {
+            "update": 30,
+            "approx_kl": 0.00011116804671473801,
+            "clip_fraction": 0.00021701389050576836,
+            "entropy": 0.1645740270614624,
+            "dev_mean_return": 22.615772366523743
+          },
+          {
+            "update": 45,
+            "approx_kl": 0.0005058099632151425,
+            "clip_fraction": 0.005425347480922937,
+            "entropy": 0.1669674962759018,
+            "dev_mean_return": 27.485705601672333
+          },
+          {
+            "update": 60,
+            "approx_kl": 8.90245646587573e-05,
+            "clip_fraction": 0.0,
+            "entropy": 0.15473704040050507,
+            "dev_mean_return": 27.010338495175045
+          },
+          {
+            "update": 75,
+            "approx_kl": 5.7421686506131664e-05,
+            "clip_fraction": 0.0,
+            "entropy": 0.16585440933704376,
+            "dev_mean_return": 27.29091585924228
+          }
+        ]
+      },
+      "73": {
+        "config": {
+          "updates": 75,
+          "environments": 48,
+          "horizon": 32,
+          "epochs": 3,
+          "minibatch": 384,
+          "learning_rate": 0.00055,
+          "gamma": 0.98,
+          "trace_decay": 0.95,
+          "clip": 0.2,
+          "entropy_weight": 0.012,
+          "value_weight": 0.35
+        },
+        "history": [
+          {
+            "update": 0,
+            "dev_mean_return": -24.907479633887608
+          },
+          {
+            "update": 1,
+            "approx_kl": 0.00010819256567629054,
+            "clip_fraction": 0.0,
+            "entropy": 0.42520615458488464,
+            "dev_mean_return": -7.1597504789630575
+          },
+          {
+            "update": 15,
+            "approx_kl": 0.00012901911395601928,
+            "clip_fraction": 0.0,
+            "entropy": 0.2340622991323471,
+            "dev_mean_return": 15.574986753364405
+          },
+          {
+            "update": 30,
+            "approx_kl": 0.00016730361676309258,
+            "clip_fraction": 0.0010850694961845875,
+            "entropy": 0.17405909299850464,
+            "dev_mean_return": 20.449479907751083
+          },
+          {
+            "update": 45,
+            "approx_kl": 0.00022440077736973763,
+            "clip_fraction": 0.0008680555620230734,
+            "entropy": 0.20022273063659668,
+            "dev_mean_return": 27.869411540528137
+          },
+          {
+            "update": 60,
+            "approx_kl": 0.00015907031774986535,
+            "clip_fraction": 0.0004340277810115367,
+            "entropy": 0.15000218152999878,
+            "dev_mean_return": 25.185685659448307
+          },
+          {
+            "update": 75,
+            "approx_kl": 1.3535708603740204e-05,
+            "clip_fraction": 0.0,
+            "entropy": 0.1486312299966812,
+            "dev_mean_return": 27.77289889504512
+          }
+        ]
+      }
+    },
+    "no-forecast": {
+      "107": {
+        "config": {
+          "updates": 75,
+          "environments": 48,
+          "horizon": 32,
+          "epochs": 3,
+          "minibatch": 384,
+          "learning_rate": 0.00055,
+          "gamma": 0.98,
+          "trace_decay": 0.95,
+          "clip": 0.2,
+          "entropy_weight": 0.012,
+          "value_weight": 0.35
+        },
+        "history": [
+          {
+            "update": 0,
+            "dev_mean_return": -13.66007679204146
+          },
+          {
+            "update": 1,
+            "approx_kl": 0.00018171830743085593,
+            "clip_fraction": 0.0,
+            "entropy": 0.412523478269577,
+            "dev_mean_return": -15.19749128818512
+          },
+          {
+            "update": 15,
+            "approx_kl": 0.00036201885086484253,
+            "clip_fraction": 0.0,
+            "entropy": 0.22936813533306122,
+            "dev_mean_return": 12.860750702520212
+          },
+          {
+            "update": 30,
+            "approx_kl": 0.00011662716860882938,
+            "clip_fraction": 0.0,
+            "entropy": 0.20021523535251617,
+            "dev_mean_return": 23.272473389903706
+          },
+          {
+            "update": 45,
+            "approx_kl": 4.4297532440396026e-05,
+            "clip_fraction": 0.0,
+            "entropy": 0.16677139699459076,
+            "dev_mean_return": 23.295139613250893
+          },
+          {
+            "update": 60,
+            "approx_kl": 6.308647425612435e-05,
+            "clip_fraction": 0.0004340277810115367,
+            "entropy": 0.15894684195518494,
+            "dev_mean_return": 24.83412201454242
+          },
+          {
+            "update": 75,
+            "approx_kl": 7.537627971032634e-05,
+            "clip_fraction": 0.0,
+            "entropy": 0.14362317323684692,
+            "dev_mean_return": 25.47635792940855
+          }
+        ]
+      },
+      "41": {
+        "config": {
+          "updates": 75,
+          "environments": 48,
+          "horizon": 32,
+          "epochs": 3,
+          "minibatch": 384,
+          "learning_rate": 0.00055,
+          "gamma": 0.98,
+          "trace_decay": 0.95,
+          "clip": 0.2,
+          "entropy_weight": 0.012,
+          "value_weight": 0.35
+        },
+        "history": [
+          {
+            "update": 0,
+            "dev_mean_return": -30.49726065248251
+          },
+          {
+            "update": 1,
+            "approx_kl": 0.00016806501662358642,
+            "clip_fraction": 0.0,
+            "entropy": 0.4073817729949951,
+            "dev_mean_return": -17.942128176490467
+          },
+          {
+            "update": 15,
+            "approx_kl": 0.00012694178440142423,
+            "clip_fraction": 0.0,
+            "entropy": 0.22411508858203888,
+            "dev_mean_return": 6.515191309154034
+          },
+          {
+            "update": 30,
+            "approx_kl": 0.00019950004934798926,
+            "clip_fraction": 0.001736111007630825,
+            "entropy": 0.15597088634967804,
+            "dev_mean_return": 19.791684257487457
+          },
+          {
+            "update": 45,
+            "approx_kl": 0.0001990615128306672,
+            "clip_fraction": 0.0008680555620230734,
+            "entropy": 0.15366435050964355,
+            "dev_mean_return": 25.502012024323147
+          },
+          {
+            "update": 60,
+            "approx_kl": 2.959083030873444e-05,
+            "clip_fraction": 0.0,
+            "entropy": 0.13988614082336426,
+            "dev_mean_return": 25.14482061068217
+          },
+          {
+            "update": 75,
+            "approx_kl": 3.593582732719369e-05,
+            "clip_fraction": 0.0,
+            "entropy": 0.14256222546100616,
+            "dev_mean_return": 26.235966088871162
+          }
+        ]
+      },
+      "73": {
+        "config": {
+          "updates": 75,
+          "environments": 48,
+          "horizon": 32,
+          "epochs": 3,
+          "minibatch": 384,
+          "learning_rate": 0.00055,
+          "gamma": 0.98,
+          "trace_decay": 0.95,
+          "clip": 0.2,
+          "entropy_weight": 0.012,
+          "value_weight": 0.35
+        },
+        "history": [
+          {
+            "update": 0,
+            "dev_mean_return": -24.907479633887608
+          },
+          {
+            "update": 1,
+            "approx_kl": 0.00010628189193084836,
+            "clip_fraction": 0.0,
+            "entropy": 0.4252198040485382,
+            "dev_mean_return": -6.628322330613931
+          },
+          {
+            "update": 15,
+            "approx_kl": 0.0001255223760381341,
+            "clip_fraction": 0.0,
+            "entropy": 0.2274683713912964,
+            "dev_mean_return": 13.833683110773563
+          },
+          {
+            "update": 30,
+            "approx_kl": 0.00012478677672334015,
+            "clip_fraction": 0.00021701389050576836,
+            "entropy": 0.17442689836025238,
+            "dev_mean_return": 19.99594851086537
+          },
+          {
+            "update": 45,
+            "approx_kl": 0.00016273003711830825,
+            "clip_fraction": 0.0013020833721384406,
+            "entropy": 0.18434099853038788,
+            "dev_mean_return": 26.626510612666607
+          },
+          {
+            "update": 60,
+            "approx_kl": 0.00012155843432992697,
+            "clip_fraction": 0.00021701389050576836,
+            "entropy": 0.14458398520946503,
+            "dev_mean_return": 24.9631450176239
+          },
+          {
+            "update": 75,
+            "approx_kl": 8.174916729331017e-06,
+            "clip_fraction": 0.0,
+            "entropy": 0.14125531911849976,
+            "dev_mean_return": 27.078241157035034
+          }
+        ]
+      }
+    }
+  },
+  "torch_version": "2.14.1+cpu",
+  "numpy_version": "2.5.4",
+  "regimes": {
+    "nominal": {
+      "scenario_seed": 803721,
+      "scenarios": 192,
+      "oracle_mean_return": 46.08557628405591,
+      "baselines": {
+        "random": {
+          "mean_return": -20.417208499585588,
+          "return_p10": -57.25765653848648,
+          "mean_science": 51.119249833747745,
+          "mean_blackout_hours": 14.307291666666666,
+          "blackout_free": 0.0,
+          "mean_transients": 2.40625,
+          "mean_oracle_gap": 66.5027847836415
+        },
+        "greedy": {
+          "mean_return": -25.011165308455627,
+          "return_p10": -59.83964043855667,
+          "mean_science": 79.70237635821104,
+          "mean_blackout_hours": 20.942708333333332,
+          "blackout_free": 0.0,
+          "mean_transients": 4.541666666666667,
+          "mean_oracle_gap": 71.09674159251153
+        },
+        "reserve": {
+          "mean_return": 6.176497682308157,
+          "return_p10": -31.921615171432496,
+          "mean_science": 64.69212268230815,
+          "mean_blackout_hours": 11.703125,
+          "blackout_free": 0.0,
+          "mean_transients": 3.5729166666666665,
+          "mean_oracle_gap": 39.90907860174775
+        }
+      },
+      "learned": {
+        "forecast": {
+          "mean_over_seeds": {
+            "mean_return": 21.729770884124772,
+            "return_p10": -17.334564626216885,
+            "mean_science": 56.972826439680325,
+            "mean_blackout_hours": 7.048611111111111,
+            "blackout_free": 0.003472222222222222,
+            "mean_transients": 3.902777777777778,
+            "mean_oracle_gap": 24.355805399931143
+          },
+          "return_min_max": [
+            21.63840636300544,
+            21.795095721880596
+          ],
+          "by_training_seed": {
+            "41": {
+              "mean_return": 21.755810567488272,
+              "return_p10": -17.769629502296446,
+              "mean_science": 56.521435567488275,
+              "mean_blackout_hours": 6.953125,
+              "blackout_free": 0.005208333333333333,
+              "mean_transients": 3.8802083333333335,
+              "mean_oracle_gap": 24.329765716567636
+            },
+            "73": {
+              "mean_return": 21.795095721880596,
+              "return_p10": -17.58435319662094,
+              "mean_science": 57.26384572188059,
+              "mean_blackout_hours": 7.09375,
+              "blackout_free": 0.005208333333333333,
+              "mean_transients": 3.9635416666666665,
+              "mean_oracle_gap": 24.290480562175315
+            },
+            "107": {
+              "mean_return": 21.63840636300544,
+              "return_p10": -16.649711179733274,
+              "mean_science": 57.13319802967211,
+              "mean_blackout_hours": 7.098958333333333,
+              "blackout_free": 0.0,
+              "mean_transients": 3.8645833333333335,
+              "mean_oracle_gap": 24.44716992105047
+            }
+          }
+        },
+        "no-forecast": {
+          "mean_over_seeds": {
+            "mean_return": 19.432384588031308,
+            "return_p10": -24.573672680060067,
+            "mean_science": 58.45148181025353,
+            "mean_blackout_hours": 7.8038194444444455,
+            "blackout_free": 0.0,
+            "mean_transients": 3.859375,
+            "mean_oracle_gap": 26.653191696024606
+          },
+          "return_min_max": [
+            19.11926351177196,
+            19.633619096751016
+          ],
+          "by_training_seed": {
+            "41": {
+              "mean_return": 19.544271155570943,
+              "return_p10": -24.564789688587187,
+              "mean_science": 58.29427115557095,
+              "mean_blackout_hours": 7.75,
+              "blackout_free": 0.0,
+              "mean_transients": 3.8645833333333335,
+              "mean_oracle_gap": 26.541305128484964
+            },
+            "73": {
+              "mean_return": 19.633619096751016,
+              "return_p10": -24.591438663005828,
+              "mean_science": 58.35757743008435,
+              "mean_blackout_hours": 7.744791666666667,
+              "blackout_free": 0.0,
+              "mean_transients": 3.8802083333333335,
+              "mean_oracle_gap": 26.451957187304895
+            },
+            "107": {
+              "mean_return": 19.11926351177196,
+              "return_p10": -24.564789688587187,
+              "mean_science": 58.70259684510529,
+              "mean_blackout_hours": 7.916666666666667,
+              "blackout_free": 0.0,
+              "mean_transients": 3.8333333333333335,
+              "mean_oracle_gap": 26.966312772283953
+            }
+          }
+        }
+      },
+      "forecast_minus_no_forecast": {
+        "mean_return_difference": 2.297386296093464,
+        "paired_scenario_bootstrap_95pct": [
+          1.25200939463555,
+          3.298360787818415
+        ],
+        "return_difference_by_training_seed": [
+          2.211539411917329,
+          2.1614766251295805,
+          2.5191428512334824
+        ]
+      },
+      "example_timelines": {
+        "reserve": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 6.888299465179443,
+            "return": 6.888299465179443
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.3823256492614746,
+            "return": 9.270625114440918
+          },
+          {
+            "hour": 3,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.3452610969543457,
+            "return": 11.615886211395264
+          },
+          {
+            "hour": 4,
+            "charge_before": 5,
+            "charge": 5,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.9322705268859863,
+            "return": 15.54815673828125
+          },
+          {
+            "hour": 5,
+            "charge_before": 5,
+            "charge": 8,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 15.54815673828125
+          },
+          {
+            "hour": 6,
+            "charge_before": 8,
+            "charge": 10,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.1643600463867188,
+            "return": 17.71251678466797
+          },
+          {
+            "hour": 7,
+            "charge_before": 10,
+            "charge": 11,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 4.114292621612549,
+            "return": 21.826809406280518
+          },
+          {
+            "hour": 8,
+            "charge_before": 11,
+            "charge": 9,
+            "solar": 4,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.001832008361816,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 9,
+            "charge_before": 9,
+            "charge": 12,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 10,
+            "charge_before": 12,
+            "charge": 9,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 8.091537475585938,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 11,
+            "charge_before": 9,
+            "charge": 9,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 12,
+            "charge_before": 9,
+            "charge": 9,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 13,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 14,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 15,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 16,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 17,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 18,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 19,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 20,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 21,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 22,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 33.92017889022827
+          },
+          {
+            "hour": 23,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 28.92017889022827
+          },
+          {
+            "hour": 24,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 23.92017889022827
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 18.92017889022827
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 13.920178890228271
+          },
+          {
+            "hour": 27,
+            "charge_before": 1,
+            "charge": 2,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 13.920178890228271
+          },
+          {
+            "hour": 28,
+            "charge_before": 2,
+            "charge": 4,
+            "solar": 3,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 13.920178890228271
+          },
+          {
+            "hour": 29,
+            "charge_before": 4,
+            "charge": 5,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.641996383666992,
+            "return": 17.562175273895264
+          },
+          {
+            "hour": 30,
+            "charge_before": 5,
+            "charge": 7,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.424435615539551,
+            "return": 19.986610889434814
+          },
+          {
+            "hour": 31,
+            "charge_before": 7,
+            "charge": 8,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.972963333129883,
+            "return": 22.959574222564697
+          },
+          {
+            "hour": 32,
+            "charge_before": 8,
+            "charge": 12,
+            "solar": 5,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 22.959574222564697
+          },
+          {
+            "hour": 33,
+            "charge_before": 12,
+            "charge": 10,
+            "solar": 4,
+            "action": "Transient",
+            "blackout": false,
+            "science": 6.286088466644287,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 34,
+            "charge_before": 10,
+            "charge": 10,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 4.0551676750183105,
+            "return": 33.300830364227295
+          },
+          {
+            "hour": 35,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 1.8860191106796265,
+            "return": 35.18684947490692
+          },
+          {
+            "hour": 36,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.219264030456543,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 37,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 38,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 39,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 40,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 41,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 42,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 43,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 44,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.406113505363464
+          },
+          {
+            "hour": 45,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 33.406113505363464
+          },
+          {
+            "hour": 46,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 28.406113505363464
+          },
+          {
+            "hour": 47,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 23.406113505363464
+          },
+          {
+            "hour": 48,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 18.406113505363464
+          }
+        ],
+        "forecast": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 6.888299465179443,
+            "return": 6.888299465179443
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.3823256492614746,
+            "return": 9.270625114440918
+          },
+          {
+            "hour": 3,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.3452610969543457,
+            "return": 11.615886211395264
+          },
+          {
+            "hour": 4,
+            "charge_before": 5,
+            "charge": 5,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.9322705268859863,
+            "return": 15.54815673828125
+          },
+          {
+            "hour": 5,
+            "charge_before": 5,
+            "charge": 8,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 15.54815673828125
+          },
+          {
+            "hour": 6,
+            "charge_before": 8,
+            "charge": 10,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.1643600463867188,
+            "return": 17.71251678466797
+          },
+          {
+            "hour": 7,
+            "charge_before": 10,
+            "charge": 11,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 4.114292621612549,
+            "return": 21.826809406280518
+          },
+          {
+            "hour": 8,
+            "charge_before": 11,
+            "charge": 9,
+            "solar": 4,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.001832008361816,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 9,
+            "charge_before": 9,
+            "charge": 12,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 10,
+            "charge_before": 12,
+            "charge": 14,
+            "solar": 3,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 11,
+            "charge_before": 14,
+            "charge": 14,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 12,
+            "charge_before": 14,
+            "charge": 14,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 13,
+            "charge_before": 14,
+            "charge": 13,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 14,
+            "charge_before": 13,
+            "charge": 12,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 15,
+            "charge_before": 12,
+            "charge": 11,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 16,
+            "charge_before": 11,
+            "charge": 10,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 17,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 18,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 19,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 20,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 21,
+            "charge_before": 6,
+            "charge": 0,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 7.671306610107422,
+            "return": 38.499948024749756
+          },
+          {
+            "hour": 22,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 33.499948024749756
+          },
+          {
+            "hour": 23,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 28.499948024749756
+          },
+          {
+            "hour": 24,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 23.499948024749756
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 18.499948024749756
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 13.499948024749756
+          },
+          {
+            "hour": 27,
+            "charge_before": 1,
+            "charge": 2,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 13.499948024749756
+          },
+          {
+            "hour": 28,
+            "charge_before": 2,
+            "charge": 4,
+            "solar": 3,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 13.499948024749756
+          },
+          {
+            "hour": 29,
+            "charge_before": 4,
+            "charge": 5,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.641996383666992,
+            "return": 17.141944408416748
+          },
+          {
+            "hour": 30,
+            "charge_before": 5,
+            "charge": 7,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.424435615539551,
+            "return": 19.5663800239563
+          },
+          {
+            "hour": 31,
+            "charge_before": 7,
+            "charge": 8,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.972963333129883,
+            "return": 22.53934335708618
+          },
+          {
+            "hour": 32,
+            "charge_before": 8,
+            "charge": 12,
+            "solar": 5,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 22.53934335708618
+          },
+          {
+            "hour": 33,
+            "charge_before": 12,
+            "charge": 10,
+            "solar": 4,
+            "action": "Transient",
+            "blackout": false,
+            "science": 6.286088466644287,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 34,
+            "charge_before": 10,
+            "charge": 12,
+            "solar": 3,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 35,
+            "charge_before": 12,
+            "charge": 13,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 36,
+            "charge_before": 13,
+            "charge": 14,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 37,
+            "charge_before": 14,
+            "charge": 13,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 38,
+            "charge_before": 13,
+            "charge": 12,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 39,
+            "charge_before": 12,
+            "charge": 11,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 40,
+            "charge_before": 11,
+            "charge": 10,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 41,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 42,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 43,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 28.82543182373047
+          },
+          {
+            "hour": 44,
+            "charge_before": 7,
+            "charge": 4,
+            "solar": 0,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.435655117034912,
+            "return": 31.26108694076538
+          },
+          {
+            "hour": 45,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.26108694076538
+          },
+          {
+            "hour": 46,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.26108694076538
+          },
+          {
+            "hour": 47,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.26108694076538
+          },
+          {
+            "hour": 48,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.26108694076538
+          }
+        ],
+        "no-forecast": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 6.888299465179443,
+            "return": 6.888299465179443
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.3823256492614746,
+            "return": 9.270625114440918
+          },
+          {
+            "hour": 3,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.3452610969543457,
+            "return": 11.615886211395264
+          },
+          {
+            "hour": 4,
+            "charge_before": 5,
+            "charge": 5,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.9322705268859863,
+            "return": 15.54815673828125
+          },
+          {
+            "hour": 5,
+            "charge_before": 5,
+            "charge": 8,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 15.54815673828125
+          },
+          {
+            "hour": 6,
+            "charge_before": 8,
+            "charge": 10,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.1643600463867188,
+            "return": 17.71251678466797
+          },
+          {
+            "hour": 7,
+            "charge_before": 10,
+            "charge": 11,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 4.114292621612549,
+            "return": 21.826809406280518
+          },
+          {
+            "hour": 8,
+            "charge_before": 11,
+            "charge": 9,
+            "solar": 4,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.001832008361816,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 9,
+            "charge_before": 9,
+            "charge": 12,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 30.828641414642334
+          },
+          {
+            "hour": 10,
+            "charge_before": 12,
+            "charge": 9,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 8.091537475585938,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 11,
+            "charge_before": 9,
+            "charge": 9,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 12,
+            "charge_before": 9,
+            "charge": 9,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 13,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 14,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 15,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 16,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 17,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 18,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 19,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 20,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 21,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 38.92017889022827
+          },
+          {
+            "hour": 22,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 33.92017889022827
+          },
+          {
+            "hour": 23,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 28.92017889022827
+          },
+          {
+            "hour": 24,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 23.92017889022827
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 18.92017889022827
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 13.920178890228271
+          },
+          {
+            "hour": 27,
+            "charge_before": 1,
+            "charge": 2,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 13.920178890228271
+          },
+          {
+            "hour": 28,
+            "charge_before": 2,
+            "charge": 4,
+            "solar": 3,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 13.920178890228271
+          },
+          {
+            "hour": 29,
+            "charge_before": 4,
+            "charge": 5,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.641996383666992,
+            "return": 17.562175273895264
+          },
+          {
+            "hour": 30,
+            "charge_before": 5,
+            "charge": 7,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.424435615539551,
+            "return": 19.986610889434814
+          },
+          {
+            "hour": 31,
+            "charge_before": 7,
+            "charge": 8,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.972963333129883,
+            "return": 22.959574222564697
+          },
+          {
+            "hour": 32,
+            "charge_before": 8,
+            "charge": 12,
+            "solar": 5,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 22.959574222564697
+          },
+          {
+            "hour": 33,
+            "charge_before": 12,
+            "charge": 10,
+            "solar": 4,
+            "action": "Transient",
+            "blackout": false,
+            "science": 6.286088466644287,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 34,
+            "charge_before": 10,
+            "charge": 12,
+            "solar": 3,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 35,
+            "charge_before": 12,
+            "charge": 13,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 36,
+            "charge_before": 13,
+            "charge": 14,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 37,
+            "charge_before": 14,
+            "charge": 13,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 38,
+            "charge_before": 13,
+            "charge": 12,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 39,
+            "charge_before": 12,
+            "charge": 11,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 40,
+            "charge_before": 11,
+            "charge": 10,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 41,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 42,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 43,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.245662689208984
+          },
+          {
+            "hour": 44,
+            "charge_before": 7,
+            "charge": 4,
+            "solar": 0,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.435655117034912,
+            "return": 31.681317806243896
+          },
+          {
+            "hour": 45,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.681317806243896
+          },
+          {
+            "hour": 46,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.681317806243896
+          },
+          {
+            "hour": 47,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.681317806243896
+          },
+          {
+            "hour": 48,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 31.681317806243896
+          }
+        ]
+      }
+    },
+    "long-storm": {
+      "scenario_seed": 803812,
+      "scenarios": 192,
+      "oracle_mean_return": -5.45987740966181,
+      "baselines": {
+        "random": {
+          "mean_return": -59.789730383083224,
+          "return_p10": -89.57353180646896,
+          "mean_science": 38.75193628358344,
+          "mean_blackout_hours": 19.708333333333332,
+          "blackout_free": 0.0,
+          "mean_transients": 1.8333333333333333,
+          "mean_oracle_gap": 54.32985297342142
+        },
+        "greedy": {
+          "mean_return": -61.151931347946324,
+          "return_p10": -88.00939766168594,
+          "mean_science": 60.82723531872034,
+          "mean_blackout_hours": 24.395833333333332,
+          "blackout_free": 0.0,
+          "mean_transients": 3.4739583333333335,
+          "mean_oracle_gap": 55.692053938284516
+        },
+        "reserve": {
+          "mean_return": -37.75515074841678,
+          "return_p10": -69.2266901254654,
+          "mean_science": 50.00526591824988,
+          "mean_blackout_hours": 17.552083333333332,
+          "blackout_free": 0.0,
+          "mean_transients": 2.8802083333333335,
+          "mean_oracle_gap": 32.295273338754974
+        }
+      },
+      "learned": {
+        "forecast": {
+          "mean_over_seeds": {
+            "mean_return": -26.35351175814867,
+            "return_p10": -58.67955259084701,
+            "mean_science": 42.839196575184666,
+            "mean_blackout_hours": 13.838541666666666,
+            "blackout_free": 0.0,
+            "mean_transients": 2.9618055555555554,
+            "mean_oracle_gap": 20.89363434848686
+          },
+          "return_min_max": [
+            -26.606159893795848,
+            -26.058208589131635
+          ],
+          "by_training_seed": {
+            "41": {
+              "mean_return": -26.058208589131635,
+              "return_p10": -59.07829676866531,
+              "mean_science": 42.32720807753503,
+              "mean_blackout_hours": 13.677083333333334,
+              "blackout_free": 0.0,
+              "mean_transients": 2.9375,
+              "mean_oracle_gap": 20.598331179469824
+            },
+            "73": {
+              "mean_return": -26.606159893795848,
+              "return_p10": -59.152815544605254,
+              "mean_science": 43.15946510620415,
+              "mean_blackout_hours": 13.953125,
+              "blackout_free": 0.0,
+              "mean_transients": 3.0104166666666665,
+              "mean_oracle_gap": 21.146282484134037
+            },
+            "107": {
+              "mean_return": -26.396166791518528,
+              "return_p10": -57.80754545927048,
+              "mean_science": 43.030916541814804,
+              "mean_blackout_hours": 13.885416666666666,
+              "blackout_free": 0.0,
+              "mean_transients": 2.9375,
+              "mean_oracle_gap": 20.93628938185672
+            }
+          }
+        },
+        "no-forecast": {
+          "mean_over_seeds": {
+            "mean_return": -30.00159619852073,
+            "return_p10": -61.0706535299619,
+            "mean_science": 45.33694546814595,
+            "mean_blackout_hours": 15.067708333333334,
+            "blackout_free": 0.0,
+            "mean_transients": 3.0243055555555554,
+            "mean_oracle_gap": 24.541718788858915
+          },
+          "return_min_max": [
+            -30.178223090867203,
+            -29.67115292698145
+          ],
+          "by_training_seed": {
+            "41": {
+              "mean_return": -30.15541257771353,
+              "return_p10": -61.27507636547089,
+              "mean_science": 45.39146242228647,
+              "mean_blackout_hours": 15.109375,
+              "blackout_free": 0.0,
+              "mean_transients": 3.046875,
+              "mean_oracle_gap": 24.69553516805172
+            },
+            "73": {
+              "mean_return": -29.67115292698145,
+              "return_p10": -61.01313199996948,
+              "mean_science": 45.25072207301855,
+              "mean_blackout_hours": 14.984375,
+              "blackout_free": 0.0,
+              "mean_transients": 3.046875,
+              "mean_oracle_gap": 24.21127551731964
+            },
+            "107": {
+              "mean_return": -30.178223090867203,
+              "return_p10": -60.923752224445344,
+              "mean_science": 45.3686519091328,
+              "mean_blackout_hours": 15.109375,
+              "blackout_free": 0.0,
+              "mean_transients": 2.9791666666666665,
+              "mean_oracle_gap": 24.718345681205392
+            }
+          }
+        }
+      },
+      "forecast_minus_no_forecast": {
+        "mean_return_difference": 3.6480844403720565,
+        "paired_scenario_bootstrap_95pct": [
+          2.784068194119673,
+          4.535281476528486
+        ],
+        "return_difference_by_training_seed": [
+          4.097203988581896,
+          3.0649930331856012,
+          3.7820562993486724
+        ]
+      },
+      "example_timelines": {
+        "reserve": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 11.801243782043457,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 7,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 3,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.1521503925323486,
+            "return": 14.953394174575806
+          },
+          {
+            "hour": 4,
+            "charge_before": 6,
+            "charge": 3,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.602290153503418,
+            "return": 24.555684328079224
+          },
+          {
+            "hour": 5,
+            "charge_before": 3,
+            "charge": 3,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7939887046813965,
+            "return": 27.34967303276062
+          },
+          {
+            "hour": 6,
+            "charge_before": 3,
+            "charge": 4,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.025538206100464,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 7,
+            "charge_before": 4,
+            "charge": 5,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.445467710494995,
+            "return": 32.82067894935608
+          },
+          {
+            "hour": 8,
+            "charge_before": 5,
+            "charge": 7,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7680132389068604,
+            "return": 35.58869218826294
+          },
+          {
+            "hour": 9,
+            "charge_before": 7,
+            "charge": 8,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.458406448364258,
+            "return": 38.0470986366272
+          },
+          {
+            "hour": 10,
+            "charge_before": 8,
+            "charge": 5,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 7.860955715179443,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 11,
+            "charge_before": 5,
+            "charge": 6,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 12,
+            "charge_before": 6,
+            "charge": 6,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 13,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 14,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 15,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 16,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 17,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 18,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 19,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 40.90805435180664
+          },
+          {
+            "hour": 20,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 35.90805435180664
+          },
+          {
+            "hour": 21,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 30.90805435180664
+          },
+          {
+            "hour": 22,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 25.90805435180664
+          },
+          {
+            "hour": 23,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 20.90805435180664
+          },
+          {
+            "hour": 24,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 15.90805435180664
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 10.90805435180664
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 5.908054351806641
+          },
+          {
+            "hour": 27,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 0.9080543518066406
+          },
+          {
+            "hour": 28,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -4.091945648193359
+          },
+          {
+            "hour": 29,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -9.09194564819336
+          },
+          {
+            "hour": 30,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -9.09194564819336
+          },
+          {
+            "hour": 31,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -14.09194564819336
+          },
+          {
+            "hour": 32,
+            "charge_before": 1,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -14.09194564819336
+          },
+          {
+            "hour": 33,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -14.09194564819336
+          },
+          {
+            "hour": 34,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -19.09194564819336
+          },
+          {
+            "hour": 35,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -24.09194564819336
+          },
+          {
+            "hour": 36,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -24.09194564819336
+          },
+          {
+            "hour": 37,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -29.09194564819336
+          },
+          {
+            "hour": 38,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -34.09194564819336
+          },
+          {
+            "hour": 39,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -39.09194564819336
+          },
+          {
+            "hour": 40,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -44.09194564819336
+          },
+          {
+            "hour": 41,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -49.09194564819336
+          },
+          {
+            "hour": 42,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -54.09194564819336
+          },
+          {
+            "hour": 43,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -59.09194564819336
+          },
+          {
+            "hour": 44,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -64.09194564819336
+          },
+          {
+            "hour": 45,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -69.09194564819336
+          },
+          {
+            "hour": 46,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -74.09194564819336
+          },
+          {
+            "hour": 47,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -79.09194564819336
+          },
+          {
+            "hour": 48,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -84.09194564819336
+          }
+        ],
+        "forecast": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 11.801243782043457,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 7,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 3,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.1521503925323486,
+            "return": 14.953394174575806
+          },
+          {
+            "hour": 4,
+            "charge_before": 6,
+            "charge": 3,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.602290153503418,
+            "return": 24.555684328079224
+          },
+          {
+            "hour": 5,
+            "charge_before": 3,
+            "charge": 3,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7939887046813965,
+            "return": 27.34967303276062
+          },
+          {
+            "hour": 6,
+            "charge_before": 3,
+            "charge": 4,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.025538206100464,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 7,
+            "charge_before": 4,
+            "charge": 7,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 8,
+            "charge_before": 7,
+            "charge": 11,
+            "solar": 5,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 9,
+            "charge_before": 11,
+            "charge": 14,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 10,
+            "charge_before": 14,
+            "charge": 11,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 7.860955715179443,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 11,
+            "charge_before": 11,
+            "charge": 12,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 12,
+            "charge_before": 12,
+            "charge": 12,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 13,
+            "charge_before": 12,
+            "charge": 11,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 14,
+            "charge_before": 11,
+            "charge": 10,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 15,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 16,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 17,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 18,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 19,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 20,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 21,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 22,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 23,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 24,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 32.23616695404053
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 27.236166954040527
+          },
+          {
+            "hour": 27,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 22.236166954040527
+          },
+          {
+            "hour": 28,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 17.236166954040527
+          },
+          {
+            "hour": 29,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 12.236166954040527
+          },
+          {
+            "hour": 30,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 12.236166954040527
+          },
+          {
+            "hour": 31,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 7.236166954040527
+          },
+          {
+            "hour": 32,
+            "charge_before": 1,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 7.236166954040527
+          },
+          {
+            "hour": 33,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 7.236166954040527
+          },
+          {
+            "hour": 34,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 2.2361669540405273
+          },
+          {
+            "hour": 35,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -2.7638330459594727
+          },
+          {
+            "hour": 36,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -2.7638330459594727
+          },
+          {
+            "hour": 37,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -7.763833045959473
+          },
+          {
+            "hour": 38,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -12.763833045959473
+          },
+          {
+            "hour": 39,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -17.763833045959473
+          },
+          {
+            "hour": 40,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -22.763833045959473
+          },
+          {
+            "hour": 41,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -27.763833045959473
+          },
+          {
+            "hour": 42,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -32.76383304595947
+          },
+          {
+            "hour": 43,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -37.76383304595947
+          },
+          {
+            "hour": 44,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -42.76383304595947
+          },
+          {
+            "hour": 45,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -47.76383304595947
+          },
+          {
+            "hour": 46,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -52.76383304595947
+          },
+          {
+            "hour": 47,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -57.76383304595947
+          },
+          {
+            "hour": 48,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -62.76383304595947
+          }
+        ],
+        "no-forecast": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 11.801243782043457,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 7,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 3,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.1521503925323486,
+            "return": 14.953394174575806
+          },
+          {
+            "hour": 4,
+            "charge_before": 6,
+            "charge": 3,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.602290153503418,
+            "return": 24.555684328079224
+          },
+          {
+            "hour": 5,
+            "charge_before": 3,
+            "charge": 3,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7939887046813965,
+            "return": 27.34967303276062
+          },
+          {
+            "hour": 6,
+            "charge_before": 3,
+            "charge": 4,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.025538206100464,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 7,
+            "charge_before": 4,
+            "charge": 7,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 8,
+            "charge_before": 7,
+            "charge": 9,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7680132389068604,
+            "return": 32.143224477767944
+          },
+          {
+            "hour": 9,
+            "charge_before": 9,
+            "charge": 12,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 32.143224477767944
+          },
+          {
+            "hour": 10,
+            "charge_before": 12,
+            "charge": 9,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 7.860955715179443,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 11,
+            "charge_before": 9,
+            "charge": 10,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 12,
+            "charge_before": 10,
+            "charge": 10,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 13,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 14,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 15,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 16,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 17,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 18,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 19,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 20,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 21,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 22,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 23,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 35.00418019294739
+          },
+          {
+            "hour": 24,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 30.004180192947388
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 25.004180192947388
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 20.004180192947388
+          },
+          {
+            "hour": 27,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 15.004180192947388
+          },
+          {
+            "hour": 28,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 10.004180192947388
+          },
+          {
+            "hour": 29,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 5.004180192947388
+          },
+          {
+            "hour": 30,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 5.004180192947388
+          },
+          {
+            "hour": 31,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 0.004180192947387695
+          },
+          {
+            "hour": 32,
+            "charge_before": 1,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 0.004180192947387695
+          },
+          {
+            "hour": 33,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 0.004180192947387695
+          },
+          {
+            "hour": 34,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -4.995819807052612
+          },
+          {
+            "hour": 35,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -9.995819807052612
+          },
+          {
+            "hour": 36,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -9.995819807052612
+          },
+          {
+            "hour": 37,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -14.995819807052612
+          },
+          {
+            "hour": 38,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -19.995819807052612
+          },
+          {
+            "hour": 39,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -24.995819807052612
+          },
+          {
+            "hour": 40,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -29.995819807052612
+          },
+          {
+            "hour": 41,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -34.99581980705261
+          },
+          {
+            "hour": 42,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -39.99581980705261
+          },
+          {
+            "hour": 43,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -44.99581980705261
+          },
+          {
+            "hour": 44,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -49.99581980705261
+          },
+          {
+            "hour": 45,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -54.99581980705261
+          },
+          {
+            "hour": 46,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -59.99581980705261
+          },
+          {
+            "hour": 47,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -64.99581980705261
+          },
+          {
+            "hour": 48,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -69.99581980705261
+          }
+        ]
+      }
+    },
+    "false-clear": {
+      "scenario_seed": 803812,
+      "scenarios": 192,
+      "oracle_mean_return": -5.45987740966181,
+      "baselines": {
+        "random": {
+          "mean_return": -59.789730383083224,
+          "return_p10": -89.57353180646896,
+          "mean_science": 38.75193628358344,
+          "mean_blackout_hours": 19.708333333333332,
+          "blackout_free": 0.0,
+          "mean_transients": 1.8333333333333333,
+          "mean_oracle_gap": 54.32985297342142
+        },
+        "greedy": {
+          "mean_return": -61.151931347946324,
+          "return_p10": -88.00939766168594,
+          "mean_science": 60.82723531872034,
+          "mean_blackout_hours": 24.395833333333332,
+          "blackout_free": 0.0,
+          "mean_transients": 3.4739583333333335,
+          "mean_oracle_gap": 55.692053938284516
+        },
+        "reserve": {
+          "mean_return": -46.932666612789035,
+          "return_p10": -75.87417855262757,
+          "mean_science": 54.2131667205443,
+          "mean_blackout_hours": 20.229166666666668,
+          "blackout_free": 0.0,
+          "mean_transients": 3.046875,
+          "mean_oracle_gap": 41.47278920312723
+        }
+      },
+      "learned": {
+        "forecast": {
+          "mean_over_seeds": {
+            "mean_return": -29.83975463691685,
+            "return_p10": -61.43021700779597,
+            "mean_science": 44.925870363083156,
+            "mean_blackout_hours": 14.953125,
+            "blackout_free": 0.0,
+            "mean_transients": 3.0729166666666665,
+            "mean_oracle_gap": 24.379877227255037
+          },
+          "return_min_max": [
+            -29.928579112514853,
+            -29.76645258627832
+          ],
+          "by_training_seed": {
+            "41": {
+              "mean_return": -29.824232211957376,
+              "return_p10": -60.91654056310654,
+              "mean_science": 44.47264278804263,
+              "mean_blackout_hours": 14.859375,
+              "blackout_free": 0.0,
+              "mean_transients": 3.0625,
+              "mean_oracle_gap": 24.364354802295566
+            },
+            "73": {
+              "mean_return": -29.76645258627832,
+              "return_p10": -61.687055230140686,
+              "mean_science": 44.84292241372168,
+              "mean_blackout_hours": 14.921875,
+              "blackout_free": 0.0,
+              "mean_transients": 3.09375,
+              "mean_oracle_gap": 24.30657517661651
+            },
+            "107": {
+              "mean_return": -29.928579112514853,
+              "return_p10": -61.687055230140686,
+              "mean_science": 45.46204588748515,
+              "mean_blackout_hours": 15.078125,
+              "blackout_free": 0.0,
+              "mean_transients": 3.0625,
+              "mean_oracle_gap": 24.468701702853043
+            }
+          }
+        },
+        "no-forecast": {
+          "mean_over_seeds": {
+            "mean_return": -30.00159619852073,
+            "return_p10": -61.0706535299619,
+            "mean_science": 45.33694546814595,
+            "mean_blackout_hours": 15.067708333333334,
+            "blackout_free": 0.0,
+            "mean_transients": 3.0243055555555554,
+            "mean_oracle_gap": 24.541718788858915
+          },
+          "return_min_max": [
+            -30.178223090867203,
+            -29.67115292698145
+          ],
+          "by_training_seed": {
+            "41": {
+              "mean_return": -30.15541257771353,
+              "return_p10": -61.27507636547089,
+              "mean_science": 45.39146242228647,
+              "mean_blackout_hours": 15.109375,
+              "blackout_free": 0.0,
+              "mean_transients": 3.046875,
+              "mean_oracle_gap": 24.69553516805172
+            },
+            "73": {
+              "mean_return": -29.67115292698145,
+              "return_p10": -61.01313199996948,
+              "mean_science": 45.25072207301855,
+              "mean_blackout_hours": 14.984375,
+              "blackout_free": 0.0,
+              "mean_transients": 3.046875,
+              "mean_oracle_gap": 24.21127551731964
+            },
+            "107": {
+              "mean_return": -30.178223090867203,
+              "return_p10": -60.923752224445344,
+              "mean_science": 45.3686519091328,
+              "mean_blackout_hours": 15.109375,
+              "blackout_free": 0.0,
+              "mean_transients": 2.9791666666666665,
+              "mean_oracle_gap": 24.718345681205392
+            }
+          }
+        }
+      },
+      "forecast_minus_no_forecast": {
+        "mean_return_difference": 0.16184156160387728,
+        "paired_scenario_bootstrap_95pct": [
+          -0.6333154411831249,
+          0.9331249323414841
+        ],
+        "return_difference_by_training_seed": [
+          0.33118036575615406,
+          -0.09529965929687023,
+          0.249643978352348
+        ]
+      },
+      "example_timelines": {
+        "reserve": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 11.801243782043457,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 7,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 3,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.1521503925323486,
+            "return": 14.953394174575806
+          },
+          {
+            "hour": 4,
+            "charge_before": 6,
+            "charge": 3,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.602290153503418,
+            "return": 24.555684328079224
+          },
+          {
+            "hour": 5,
+            "charge_before": 3,
+            "charge": 3,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7939887046813965,
+            "return": 27.34967303276062
+          },
+          {
+            "hour": 6,
+            "charge_before": 3,
+            "charge": 4,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.025538206100464,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 7,
+            "charge_before": 4,
+            "charge": 5,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.445467710494995,
+            "return": 32.82067894935608
+          },
+          {
+            "hour": 8,
+            "charge_before": 5,
+            "charge": 7,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7680132389068604,
+            "return": 35.58869218826294
+          },
+          {
+            "hour": 9,
+            "charge_before": 7,
+            "charge": 8,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.458406448364258,
+            "return": 38.0470986366272
+          },
+          {
+            "hour": 10,
+            "charge_before": 8,
+            "charge": 5,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 7.860955715179443,
+            "return": 45.90805435180664
+          },
+          {
+            "hour": 11,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.7705025672912598,
+            "return": 49.6785569190979
+          },
+          {
+            "hour": 12,
+            "charge_before": 4,
+            "charge": 4,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 49.6785569190979
+          },
+          {
+            "hour": 13,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 49.6785569190979
+          },
+          {
+            "hour": 14,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 49.6785569190979
+          },
+          {
+            "hour": 15,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 49.6785569190979
+          },
+          {
+            "hour": 16,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 49.6785569190979
+          },
+          {
+            "hour": 17,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 44.6785569190979
+          },
+          {
+            "hour": 18,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 39.6785569190979
+          },
+          {
+            "hour": 19,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 34.6785569190979
+          },
+          {
+            "hour": 20,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 29.6785569190979
+          },
+          {
+            "hour": 21,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 24.6785569190979
+          },
+          {
+            "hour": 22,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 19.6785569190979
+          },
+          {
+            "hour": 23,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 14.6785569190979
+          },
+          {
+            "hour": 24,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 9.6785569190979
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 4.6785569190979
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -0.3214430809020996
+          },
+          {
+            "hour": 27,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -5.3214430809021
+          },
+          {
+            "hour": 28,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -10.3214430809021
+          },
+          {
+            "hour": 29,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -15.3214430809021
+          },
+          {
+            "hour": 30,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -15.3214430809021
+          },
+          {
+            "hour": 31,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -20.3214430809021
+          },
+          {
+            "hour": 32,
+            "charge_before": 1,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -20.3214430809021
+          },
+          {
+            "hour": 33,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -20.3214430809021
+          },
+          {
+            "hour": 34,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -25.3214430809021
+          },
+          {
+            "hour": 35,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -30.3214430809021
+          },
+          {
+            "hour": 36,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -30.3214430809021
+          },
+          {
+            "hour": 37,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -35.3214430809021
+          },
+          {
+            "hour": 38,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -40.3214430809021
+          },
+          {
+            "hour": 39,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -45.3214430809021
+          },
+          {
+            "hour": 40,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -50.3214430809021
+          },
+          {
+            "hour": 41,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -55.3214430809021
+          },
+          {
+            "hour": 42,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -60.3214430809021
+          },
+          {
+            "hour": 43,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -65.3214430809021
+          },
+          {
+            "hour": 44,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -70.3214430809021
+          },
+          {
+            "hour": 45,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -75.3214430809021
+          },
+          {
+            "hour": 46,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -80.3214430809021
+          },
+          {
+            "hour": 47,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -85.3214430809021
+          },
+          {
+            "hour": 48,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -90.3214430809021
+          }
+        ],
+        "forecast": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 11.801243782043457,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 7,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 3,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.1521503925323486,
+            "return": 14.953394174575806
+          },
+          {
+            "hour": 4,
+            "charge_before": 6,
+            "charge": 3,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.602290153503418,
+            "return": 24.555684328079224
+          },
+          {
+            "hour": 5,
+            "charge_before": 3,
+            "charge": 3,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7939887046813965,
+            "return": 27.34967303276062
+          },
+          {
+            "hour": 6,
+            "charge_before": 3,
+            "charge": 4,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.025538206100464,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 7,
+            "charge_before": 4,
+            "charge": 7,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 8,
+            "charge_before": 7,
+            "charge": 11,
+            "solar": 5,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 9,
+            "charge_before": 11,
+            "charge": 14,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 10,
+            "charge_before": 14,
+            "charge": 11,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 7.860955715179443,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 11,
+            "charge_before": 11,
+            "charge": 12,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 12,
+            "charge_before": 12,
+            "charge": 12,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 13,
+            "charge_before": 12,
+            "charge": 11,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 14,
+            "charge_before": 11,
+            "charge": 10,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 15,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 16,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 17,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 18,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 19,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 20,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 21,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 22,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 23,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 24,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 37.23616695404053
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 32.23616695404053
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 27.236166954040527
+          },
+          {
+            "hour": 27,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 22.236166954040527
+          },
+          {
+            "hour": 28,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 17.236166954040527
+          },
+          {
+            "hour": 29,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 12.236166954040527
+          },
+          {
+            "hour": 30,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 12.236166954040527
+          },
+          {
+            "hour": 31,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 7.236166954040527
+          },
+          {
+            "hour": 32,
+            "charge_before": 1,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 7.236166954040527
+          },
+          {
+            "hour": 33,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 7.236166954040527
+          },
+          {
+            "hour": 34,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 2.2361669540405273
+          },
+          {
+            "hour": 35,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -2.7638330459594727
+          },
+          {
+            "hour": 36,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -2.7638330459594727
+          },
+          {
+            "hour": 37,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -7.763833045959473
+          },
+          {
+            "hour": 38,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -12.763833045959473
+          },
+          {
+            "hour": 39,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -17.763833045959473
+          },
+          {
+            "hour": 40,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -22.763833045959473
+          },
+          {
+            "hour": 41,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -27.763833045959473
+          },
+          {
+            "hour": 42,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -32.76383304595947
+          },
+          {
+            "hour": 43,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -37.76383304595947
+          },
+          {
+            "hour": 44,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -42.76383304595947
+          },
+          {
+            "hour": 45,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -47.76383304595947
+          },
+          {
+            "hour": 46,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -52.76383304595947
+          },
+          {
+            "hour": 47,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -57.76383304595947
+          },
+          {
+            "hour": 48,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -62.76383304595947
+          }
+        ],
+        "no-forecast": [
+          {
+            "hour": 1,
+            "charge_before": 13,
+            "charge": 7,
+            "solar": 0,
+            "action": "Transient",
+            "blackout": false,
+            "science": 11.801243782043457,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 2,
+            "charge_before": 7,
+            "charge": 7,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 11.801243782043457
+          },
+          {
+            "hour": 3,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 2,
+            "action": "Survey",
+            "blackout": false,
+            "science": 3.1521503925323486,
+            "return": 14.953394174575806
+          },
+          {
+            "hour": 4,
+            "charge_before": 6,
+            "charge": 3,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 9.602290153503418,
+            "return": 24.555684328079224
+          },
+          {
+            "hour": 5,
+            "charge_before": 3,
+            "charge": 3,
+            "solar": 3,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7939887046813965,
+            "return": 27.34967303276062
+          },
+          {
+            "hour": 6,
+            "charge_before": 3,
+            "charge": 4,
+            "solar": 4,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.025538206100464,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 7,
+            "charge_before": 4,
+            "charge": 7,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 29.375211238861084
+          },
+          {
+            "hour": 8,
+            "charge_before": 7,
+            "charge": 9,
+            "solar": 5,
+            "action": "Survey",
+            "blackout": false,
+            "science": 2.7680132389068604,
+            "return": 32.143224477767944
+          },
+          {
+            "hour": 9,
+            "charge_before": 9,
+            "charge": 12,
+            "solar": 4,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 32.143224477767944
+          },
+          {
+            "hour": 10,
+            "charge_before": 12,
+            "charge": 9,
+            "solar": 3,
+            "action": "Transient",
+            "blackout": false,
+            "science": 7.860955715179443,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 11,
+            "charge_before": 9,
+            "charge": 10,
+            "solar": 2,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 12,
+            "charge_before": 10,
+            "charge": 10,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 13,
+            "charge_before": 10,
+            "charge": 9,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 14,
+            "charge_before": 9,
+            "charge": 8,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 15,
+            "charge_before": 8,
+            "charge": 7,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 16,
+            "charge_before": 7,
+            "charge": 6,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 17,
+            "charge_before": 6,
+            "charge": 5,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 18,
+            "charge_before": 5,
+            "charge": 4,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 19,
+            "charge_before": 4,
+            "charge": 3,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 20,
+            "charge_before": 3,
+            "charge": 2,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 21,
+            "charge_before": 2,
+            "charge": 1,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 22,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 40.00418019294739
+          },
+          {
+            "hour": 23,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 35.00418019294739
+          },
+          {
+            "hour": 24,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 30.004180192947388
+          },
+          {
+            "hour": 25,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 25.004180192947388
+          },
+          {
+            "hour": 26,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 20.004180192947388
+          },
+          {
+            "hour": 27,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 15.004180192947388
+          },
+          {
+            "hour": 28,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 10.004180192947388
+          },
+          {
+            "hour": 29,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 5.004180192947388
+          },
+          {
+            "hour": 30,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 5.004180192947388
+          },
+          {
+            "hour": 31,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": 0.004180192947387695
+          },
+          {
+            "hour": 32,
+            "charge_before": 1,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 0.004180192947387695
+          },
+          {
+            "hour": 33,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": 0.004180192947387695
+          },
+          {
+            "hour": 34,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -4.995819807052612
+          },
+          {
+            "hour": 35,
+            "charge_before": 0,
+            "charge": 1,
+            "solar": 1,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -9.995819807052612
+          },
+          {
+            "hour": 36,
+            "charge_before": 1,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": false,
+            "science": 0.0,
+            "return": -9.995819807052612
+          },
+          {
+            "hour": 37,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -14.995819807052612
+          },
+          {
+            "hour": 38,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -19.995819807052612
+          },
+          {
+            "hour": 39,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -24.995819807052612
+          },
+          {
+            "hour": 40,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -29.995819807052612
+          },
+          {
+            "hour": 41,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -34.99581980705261
+          },
+          {
+            "hour": 42,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -39.99581980705261
+          },
+          {
+            "hour": 43,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -44.99581980705261
+          },
+          {
+            "hour": 44,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -49.99581980705261
+          },
+          {
+            "hour": 45,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -54.99581980705261
+          },
+          {
+            "hour": 46,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -59.99581980705261
+          },
+          {
+            "hour": 47,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -64.99581980705261
+          },
+          {
+            "hour": 48,
+            "charge_before": 0,
+            "charge": 0,
+            "solar": 0,
+            "action": "Standby",
+            "blackout": true,
+            "science": 0.0,
+            "return": -69.99581980705261
+          }
+        ]
+      },
+      "false_clear_minus_long_storm": {
+        "random": {
+          "mean_return_difference": 0.0,
+          "paired_scenario_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "greedy": {
+          "mean_return_difference": 0.0,
+          "paired_scenario_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        },
+        "reserve": {
+          "mean_return_difference": -9.177515864372253,
+          "paired_scenario_bootstrap_95pct": [
+            -10.202525195215518,
+            -8.18700601332821
+          ]
+        },
+        "forecast": {
+          "mean_return_difference": -3.486242878768179,
+          "paired_scenario_bootstrap_95pct": [
+            -4.159169368999493,
+            -2.818849588946129
+          ]
+        },
+        "no-forecast": {
+          "mean_return_difference": 0.0,
+          "paired_scenario_bootstrap_95pct": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

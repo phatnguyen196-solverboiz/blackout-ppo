@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blackout PPO | Observatory policy lab</title>
+<style>
+:root{color-scheme:dark;--bg:#141719;--panel:#1c2124;--line:#343e40;--text:#eef4e9;--muted:#acb9b6;--accent:#d3f184;font-family:system-ui,sans-serif;color:var(--text);background:var(--bg)}
+*{box-sizing:border-box}body{margin:0}main,header > div{width:min(1150px,calc(100% - 36px));margin:0 auto}header{border-bottom:1px solid var(--line)}header > div{padding:15px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}header strong{color:var(--accent)}header small{color:var(--muted);text-align:right}main{padding:45px 0 32px}h1{font-size:clamp(2.1rem,7vw,4rem);line-height:1;letter-spacing:-.055em;margin:0 0 13px}h2{font-size:1.18rem;margin:0}p{color:var(--muted);line-height:1.5;margin:6px 0}main>p{max-width:66ch;margin-bottom:24px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px;margin:0 0 15px;min-width:0}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.eyeline{display:flex;gap:10px 20px;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}.eyeline span:before{content:"";display:inline-block;vertical-align:middle;width:12px;height:3px;background:var(--tone);margin-right:5px}select,input{font:inherit;accent-color:var(--accent)}select{padding:8px;background:var(--bg);border:1px solid var(--line);border-radius:6px;color:var(--text);margin-left:8px}label{font-size:.88rem;color:var(--muted)}canvas{width:100%;height:235px;display:block;margin-top:10px}.hour{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center}.event-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin-top:12px}.event{border:1px solid var(--line);padding:8px 10px;border-radius:6px}.event strong{font-size:.86rem}.event p{font-size:.82rem;margin:2px 0}.table-wrap{overflow-x:auto;margin-top:7px}table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums;min-width:550px}th,td{padding:9px;border-bottom:1px solid var(--line);font-size:.84rem}th,td:first-child{white-space:nowrap}thead th{color:var(--muted)}tbody tr:last-child td{border-bottom:0}footer{font-size:.83rem;color:var(--muted)}.metrics-note{margin-top:7px;font-size:.84rem}@media(max-width:550px){main{padding-top:30px}.panel{padding:13px}canvas{height:195px}}
+</style>
+<header><div><strong>Blackout PPO</strong><small>Solar observatory simulator</small></div></header>
+<main>
+  <h1>Keep the observatory online</h1>
+  <p>Watch trained policies spend the same battery under different weather forecasts. Science earns points. Each blackout hour costs five.</p>
+  <section class="panel" aria-label="Policy timeline">
+    <div class="bar"><h2>Battery through the mission</h2><label>Weather <select id="regime"><option value="nominal">Nominal storms</option><option value="long-storm" selected>Long storms</option><option value="false-clear">False-clear forecast</option></select></label></div>
+    <canvas id="battery" role="img" aria-label="Battery charge by hour for two PPO policies and the reserve rule"></canvas>
+    <div id="legend" class="eyeline"></div>
+    <div class="hour"><label for="hour">Hour <output id="selected-hour"></output></label><input type="range" min="1" max="48" value="18" id="hour"></div>
+    <div class="event-grid" id="events" aria-live="polite"></div>
+  </section>
+  <section class="panel" aria-label="Held-out policy comparison">
+    <h2>Held-out policy comparison</h2><p id="fixture" class="metrics-note"></p>
+    <div class="table-wrap" tabindex="0" aria-label="Benchmark score table"><table><thead><tr><th scope="col">Policy</th><th scope="col">Mean return</th><th scope="col">10th percentile</th><th scope="col">Mean science</th><th scope="col">Blackout hours</th></tr></thead><tbody id="scores"></tbody></table></div>
+  </section>
+  <footer>Example traces use the first held-out scenario and the first listed training seed. The 16-unit battery is scored after each action and recharge.</footer>
+</main>
+<script type="application/json" id="benchmark-data">__BLACKOUT_DATA__</script>
+<script>
+const get = (id) => document.getElementById(id);
+const data = JSON.parse(get('benchmark-data').textContent);
+const names = {random:'Uniform legal',greedy:'Immediate points',reserve:'Reserve rule',forecast:'Forecast PPO','no-forecast':'No-forecast PPO'};
+const tones = {reserve:'#f1ad77',forecast:'#d3f184','no-forecast':'#87c6ff'};
+const traceKeys = ['reserve','no-forecast','forecast'];
+const make = (tag,text) => {const item=document.createElement(tag);item.textContent=text;return item;};
+const fmt = (value) => value.toFixed(1);
+for (const key of traceKeys) {
+  const item = make('span',names[key]);
+  item.style.setProperty('--tone',tones[key]);
+  get('legend').append(item);
+}
+function chart(timelines, hour) {
+  const canvas = get('battery');
+  const {width, height} = canvas.getBoundingClientRect();
+  const ratio = window.devicePixelRatio || 1;
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  const ctx = canvas.getContext('2d');
+  ctx.scale(ratio,ratio);
+  const left = 29, right = width - 11, top = 12, bottom = height - 22;
+  const x = (h)=>(h - 1) / 47 * (right - left) + left;
+  const y = (energy)=>bottom - energy / 16 * (bottom - top);
+  ctx.font='12px system-ui';
+  ctx.fillStyle='#acb9b6';
+  ctx.strokeStyle='#343e40';
+  ctx.lineWidth=1;
+  for (const energy of [0,4,8,12,16]) {
+    ctx.fillText(energy,0,y(energy)+4);
+    ctx.beginPath();ctx.moveTo(left,y(energy));ctx.lineTo(right,y(energy));ctx.stroke();
+  }
+  for(const tick of [1,12,24,36,48]) ctx.fillText(tick,x(tick)-6,height-3);
+  ctx.strokeStyle='#829793';ctx.beginPath();ctx.moveTo(x(hour),top);ctx.lineTo(x(hour),bottom);ctx.stroke();
+  for(const key of traceKeys) {
+    ctx.strokeStyle=tones[key];ctx.lineWidth=2;
+    ctx.beginPath();
+    for(const record of timelines[key]) {
+      if(record.hour===1)ctx.moveTo(x(record.hour),y(record.charge));
+      else ctx.lineTo(x(record.hour),y(record.charge));
+    }
+    ctx.stroke();ctx.fillStyle=tones[key];ctx.beginPath();ctx.arc(x(hour),y(timelines[key][hour-1].charge),4,0,Math.PI*2);ctx.fill();
+  }
+}
+function render() {
+  const report = data.regimes[get('regime').value];
+  const hour = Number(get('hour').value);
+  get('selected-hour').value=hour;
+  const timelines=report.example_timelines;
+  chart(timelines,hour);
+  get('events').replaceChildren(...traceKeys.map((key)=>{
+    const tick=timelines[key][hour-1], node=make('div','');
+    node.className='event';
+    node.append(make('strong',`${names[key]} · ${tick.action}`),make('p', `${tick.charge_before} → ${tick.charge} charge · ${tick.solar} solar · ${fmt(tick.science)} science${tick.blackout ? ' · blackout' : ''}`));
+    return node;
+  }));
+  const scores=Object.entries(report.baselines).concat(Object.entries(report.learned).map(([key,row])=>[key,row.mean_over_seeds]));
+  get('scores').replaceChildren(...scores.map(([key,row])=>{
+    const tr=make('tr','');
+    tr.append(...[names[key],fmt(row.mean_return),fmt(row.return_p10),fmt(row.mean_science),fmt(row.mean_blackout_hours)].map(value=>make('td',value)));
+    return tr;
+  }));
+  get('fixture').textContent=`${report.scenarios} paired missions · Training seeds ${data.training_seeds.join(', ')} · Clairvoyant return ceiling ${fmt(report.oracle_mean_return)}`;
+}
+get('regime').addEventListener('change',render);
+get('hour').addEventListener('input',render);
+window.addEventListener('resize',render);
+render();
+</script>
+</html>
