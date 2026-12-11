@@ -50,6 +50,25 @@ On long storms, forecast PPO beat the reserve rule by **11.4 return points**, wi
 
 Biasing the forecast on those same missions reduced forecast PPO's mean return by **3.49 points**. The no-forecast policy's score stayed constant, and the small remaining advantage of the biased forecast was **0.16 points** with a paired interval of **[−0.63, 0.93]**. The bootstrap resamples missions after averaging over the fixed training seeds. It estimates scenario uncertainty for these fitted policies. [Full recorded metrics](artifacts/benchmark.json)
 
+## Constant forecast bias sweep
+
+```sh
+python -m blackout_ppo sweep
+python -m blackout_ppo sweep --biases -8 -4 0 4 8 12 --json runs/my-sweep.json
+```
+
+`sweep` adds a constant offset to the issued six-hour estimate and clips it to the simulator's range. Weather, available captures, initial batteries, and all six fitted checkpoints stay fixed across the 192 long-storm missions. Each return delta is paired with the zero-offset mission. The report includes the reserve rule under the same interventions and a fixed no-forecast control.
+
+| Forecast offset | Forecast PPO mean return | Change from zero | Paired 95% interval |
+| ---: | ---: | ---: | ---: |
+| −4 | −25.04 | +1.32 | [0.77, 1.90] |
+| 0 | −26.35 | 0.00 | [0.00, 0.00] |
+| +4 | −29.53 | −3.18 | [−3.90, −2.47] |
+| +8 | −33.26 | −6.90 | [−8.06, −5.77] |
+| +12 | −37.81 | −11.45 | [−12.77, −10.23] |
+
+The no-forecast mean is −30.00. Positive bias reduces returns across this grid, and mild pessimism improves return under this fixture's reward. [Full sweep output](artifacts/forecast-sensitivity.json)
+
 The simulator deliberately creates some energy deficits that even the clairvoyant policy cannot avoid. The reward trades science against downtime, and the reported blackout frequencies remain substantial. The experiment measures performance on this finite synthetic system under one reward schedule and one forecast error model.
 
 ## Research references

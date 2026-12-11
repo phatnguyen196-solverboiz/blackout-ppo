@@ -9,6 +9,7 @@ HORIZON = 48
 CAPACITY = 16
 COST = np.array([1, 3, 6], dtype=np.int64)
 BLACKOUT_PENALTY = 5.0
+FORECAST_LIMIT = 36
 ACTIONS = ("Standby", "Survey", "Transient")
 FEATURES = 10
 REGIMES = ("nominal", "long-storm", "false-clear")
@@ -48,7 +49,7 @@ def generate(count, seed, regime="nominal"):
     padded = np.pad(solar, ((0, 0), (0, 6)))
     next_solar = sum(padded[:, offset:HORIZON + offset] for offset in range(1, 7))
     bias = np.where(storm, 7.0, 1.5) if regime == "false-clear" else 0
-    forecast = np.clip(next_solar + rng.normal(0, 2.3, size=solar.shape) + bias, 0, 36).astype(np.float32)
+    forecast = np.clip(next_solar + rng.normal(0, 2.3, size=solar.shape) + bias, 0, FORECAST_LIMIT).astype(np.float32)
     return Scenarios(solar, forecast, points, rng.integers(8, 16, size=count))
 
 
@@ -80,7 +81,7 @@ class Observatory:
         theta = 2 * np.pi * ((h + 6) % 24) / 24
         points = self.scenarios.points[:, h]
         solar = self.scenarios.solar[:, h]
-        forecast = self.scenarios.forecast[:, h] / 36 if self.use_forecast else np.zeros(n)
+        forecast = self.scenarios.forecast[:, h] / FORECAST_LIMIT if self.use_forecast else np.zeros(n)
         features = np.column_stack((self.charge / CAPACITY, solar / 6, forecast,
                                     np.full(n, np.sin(theta)), np.full(n, np.cos(theta)),
                                     np.full(n, (HORIZON - h) / HORIZON), points[:, 1] / 4.3,

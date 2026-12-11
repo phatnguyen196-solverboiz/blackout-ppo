@@ -1,14 +1,17 @@
 """Replay common held-out disturbances and solve a clairvoyant DP ceiling."""
 
+from dataclasses import replace
+
 import numpy as np
 import torch
 
 from .agent import ActorCritic
-from .environment import ACTIONS, CAPACITY, COST, HORIZON, Observatory, REGIMES, generate, legal_actions, transition
+from .environment import ACTIONS, CAPACITY, COST, FORECAST_LIMIT, HORIZON, Observatory, REGIMES, generate, legal_actions, transition
 
 
 SCENARIO_SEEDS = dict(zip(REGIMES, (803_721, 803_812, 803_812)))
 BASELINES = ("random", "greedy", "reserve")
+DEFAULT_BIASES = (-8, -4, 0, 4, 8, 12)
 
 
 def oracle(scenarios):
@@ -96,7 +99,7 @@ def bootstrap_interval(delta, seed):
     return np.quantile(resampled, [.025, .975]).tolist()
 
 
-def benchmark(checkpoints, count):
+def group_checkpoints(checkpoints):
     runs = {"forecast": {}, "no-forecast": {}}
     for checkpoint in checkpoints:
         arm = "forecast" if checkpoint["forecast"] else "no-forecast"
@@ -106,6 +109,58 @@ def benchmark(checkpoints, count):
         runs[arm][seed] = checkpoint
     if not runs["forecast"] or runs["forecast"].keys() != runs["no-forecast"].keys():
         raise ValueError("Provide matched seeds for both training arms.")
+    return runs
+
+
+def forecast_sweep(checkpoints, count, biases=DEFAULT_BIASES):
+    """Intervene on the issued estimate and pair each return with the zero-bias mission."""
+    biases = tuple(biases)
+    if not biases or len(set(biases)) != len(biases) or not all(np.isfinite(biases)):
+        raise ValueError("Provide distinct, finite forecast biases.")
+    runs = group_checkpoints(checkpoints)
+    seeds = sorted(runs["forecast"])
+    scenario_seed = SCENARIO_SEEDS["long-storm"]
+    scenarios = generate(count, scenario_seed, "long-storm")
+    ceiling = oracle(scenarios)
+
+    def run_arm(arm, mission):
+        return [rollout(mission, checkpoint=runs[arm][seed]) for seed in seeds]
+
+    def aggregate(rolls):
+        return {key: float(np.mean([roll[key] for roll in rolls])) for key in ("return", "blackouts", "science")}
+
+    def comparison(rolls, reference):
+        interventions = np.stack([roll["return"] for roll in rolls])
+        if np.any(interventions > ceiling + 1e-5):
+            raise AssertionError("A policy exceeded the exact simulator ceiling.")
+        delta = (interventions - reference).mean(axis=0)
+        return {"mean_return_difference": float(delta.mean()),
+                "paired_scenario_bootstrap_95pct": bootstrap_interval(delta, scenario_seed + 10)}
+
+    reference = run_arm("forecast", scenarios)
+    reference_returns = np.stack([roll["return"] for roll in reference])
+    reserve = rollout(scenarios, baseline="reserve")
+    no_forecast = aggregate(run_arm("no-forecast", scenarios))
+    conditions = []
+    for bias in sorted(biases):
+        if bias == 0:
+            forecast_rolls, reserve_roll = reference, reserve
+        else:
+            adjusted = np.clip(scenarios.forecast.astype(np.float64) + bias, 0, FORECAST_LIMIT).astype(np.float32)
+            modified = replace(scenarios, forecast=adjusted)
+            forecast_rolls = run_arm("forecast", modified)
+            reserve_roll = rollout(modified, baseline="reserve")
+        conditions.append({
+            "bias": bias, "forecast_ppo": aggregate(forecast_rolls), "reserve": aggregate([reserve_roll]),
+            "forecast_ppo_delta": comparison(forecast_rolls, reference_returns),
+            "reserve_delta": comparison([reserve_roll], reserve["return"][None, :]),
+        })
+    return {"scenario_seed": scenario_seed, "scenarios": count, "training_seeds": seeds,
+            "forecast_clip": [0, FORECAST_LIMIT], "no_forecast_ppo": no_forecast, "conditions": conditions}
+
+
+def benchmark(checkpoints, count):
+    runs = group_checkpoints(checkpoints)
     seeds = sorted(runs["forecast"])
     all_regimes = {}
     long_storm_returns = {}

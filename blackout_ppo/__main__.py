@@ -2,12 +2,13 @@
 
 import argparse
 import json
+import math
 from pathlib import Path
 
 import torch
 
 from .agent import Config, train
-from .evaluation import benchmark
+from .evaluation import DEFAULT_BIASES, benchmark, forecast_sweep
 from .report import write_report
 
 
@@ -30,6 +31,11 @@ def main():
     evaluation.add_argument("--episodes", type=positive, default=192)
     evaluation.add_argument("--json", type=Path, default=Path("runs/benchmark.json"))
     evaluation.add_argument("--html", type=Path, default=Path("runs/lab.html"))
+    sensitivity = commands.add_parser("sweep", help="stress-test constant forecast bias on the same missions")
+    sensitivity.add_argument("--checkpoints", type=Path, default=Path("artifacts/policies"))
+    sensitivity.add_argument("--episodes", type=positive, default=192)
+    sensitivity.add_argument("--biases", type=float, nargs="+", default=DEFAULT_BIASES)
+    sensitivity.add_argument("--json", type=Path, default=Path("runs/forecast-sensitivity.json"))
     args = parser.parse_args()
     torch.set_num_threads(1)
     if args.command == "train":
@@ -47,12 +53,25 @@ def main():
     paths = sorted(args.checkpoints.glob("policy-*.pt"))
     if not paths:
         parser.error(f"No checkpoints found in {args.checkpoints}.")
-    if args.json.resolve() == args.html.resolve():
+    if args.command == "benchmark" and args.json.resolve() == args.html.resolve():
         parser.error("JSON and HTML output paths must differ.")
+    if args.command == "sweep" and (len(set(args.biases)) != len(args.biases) or not all(map(math.isfinite, args.biases))):
+        parser.error("Provide distinct, finite forecast biases.")
+    outputs = [args.json] if args.command == "sweep" else [args.json, args.html]
+    if {path.resolve() for path in paths} & {path.resolve() for path in outputs}:
+        parser.error("Report paths must differ from checkpoint paths.")
     checkpoints = [torch.load(path, weights_only=True, map_location="cpu") for path in paths]
-    result = benchmark(checkpoints, args.episodes)
+    result = (forecast_sweep(checkpoints, args.episodes, args.biases) if args.command == "sweep"
+              else benchmark(checkpoints, args.episodes))
     args.json.parent.mkdir(parents=True, exist_ok=True)
     args.json.write_text(json.dumps(result, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    if args.command == "sweep":
+        print(f"{'Bias':>6} {'Forecast return':>16} {'Delta vs zero':>14} {'Reserve return':>15}")
+        for row in result["conditions"]:
+            print(f"{row['bias']:6g} {row['forecast_ppo']['return']:16.2f} "
+                  f"{row['forecast_ppo_delta']['mean_return_difference']:14.2f} {row['reserve']['return']:15.2f}")
+        print(f"Saved {args.json}")
+        return
     write_report(result, args.html)
     print(f"{'Regime':15} {'Random':>8} {'Greedy':>8} {'Reserve':>8} {'Forecast':>10} {'No forecast':>12} {'Oracle':>8}")
     for regime, data in result["regimes"].items():

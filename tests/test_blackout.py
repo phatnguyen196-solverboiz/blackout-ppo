@@ -6,7 +6,7 @@ import torch
 
 from blackout_ppo.agent import ActorCritic, Collector, Config, generalized_advantage, train
 from blackout_ppo.environment import CAPACITY, COST, HORIZON, Observatory, Scenarios, generate
-from blackout_ppo.evaluation import SCENARIO_SEEDS, benchmark, oracle, rollout
+from blackout_ppo.evaluation import SCENARIO_SEEDS, benchmark, forecast_sweep, oracle, rollout
 
 
 class ObservatoryTests(unittest.TestCase):
@@ -101,6 +101,13 @@ class PPOTests(unittest.TestCase):
         controlled = result["regimes"]["false-clear"]["false_clear_minus_long_storm"]
         self.assertEqual(controlled["no-forecast"]["mean_return_difference"], 0)
         self.assertEqual(controlled["greedy"]["mean_return_difference"], 0)
+        sweep = forecast_sweep([trained, ablation], 5, (-8, 0, 12))
+        self.assertEqual([point["bias"] for point in sweep["conditions"]], [-8, 0, 12])
+        neutral = sweep["conditions"][1]
+        long_storm = result["regimes"]["long-storm"]["learned"]
+        self.assertEqual(neutral["forecast_ppo"]["return"], long_storm["forecast"]["mean_over_seeds"]["mean_return"])
+        self.assertEqual(sweep["no_forecast_ppo"]["return"], long_storm["no-forecast"]["mean_over_seeds"]["mean_return"])
+        self.assertEqual(neutral["forecast_ppo_delta"]["paired_scenario_bootstrap_95pct"], [0.0, 0.0])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,182 @@
+{
+  "scenario_seed": 803812,
+  "scenarios": 192,
+  "training_seeds": [
+    41,
+    73,
+    107
+  ],
+  "forecast_clip": [
+    0,
+    36
+  ],
+  "no_forecast_ppo": {
+    "return": -30.001596198520726,
+    "blackouts": 15.067708333333334,
+    "science": 45.33694546814594
+  },
+  "conditions": [
+    {
+      "bias": -8,
+      "forecast_ppo": {
+        "return": -26.02515456577142,
+        "blackouts": 13.161458333333334,
+        "science": 39.78213710089525
+      },
+      "reserve": {
+        "return": -32.20663556332389,
+        "blackouts": 15.927083333333334,
+        "science": 47.42878110334277
+      },
+      "forecast_ppo_delta": {
+        "mean_return_difference": 0.3283571923772494,
+        "paired_scenario_bootstrap_95pct": [
+          -0.37989924092673594,
+          1.1094507110512088
+        ]
+      },
+      "reserve_delta": {
+        "mean_return_difference": 5.548515185092886,
+        "paired_scenario_bootstrap_95pct": [
+          4.623671731352806,
+          6.545854883423695
+        ]
+      }
+    },
+    {
+      "bias": -4,
+      "forecast_ppo": {
+        "return": -25.035345857135123,
+        "blackouts": 13.180555555555555,
+        "science": 40.86743192064265
+      },
+      "reserve": {
+        "return": -33.14080414238075,
+        "blackouts": 16.213541666666668,
+        "science": 47.92690419095258
+      },
+      "forecast_ppo_delta": {
+        "mean_return_difference": 1.3181659010135465,
+        "paired_scenario_bootstrap_95pct": [
+          0.7661450875767817,
+          1.9033514984883368
+        ]
+      },
+      "reserve_delta": {
+        "mean_return_difference": 4.614346606036027,
+        "paired_scenario_bootstrap_95pct": [
+          3.810222406762963,
+          5.477403498503069
+        ]
+      }
+    },
+    {
+      "bias": 0,
+      "forecast_ppo": {
+        "return": -26.35351175814867,
+        "blackouts": 13.838541666666666,
+        "science": 42.839196575184666
+      },
+      "reserve": {
+        "return": -37.75515074841678,
+        "blackouts": 17.552083333333332,
+        "science": 50.00526591824988
+      },
+      "forecast_ppo_delta": {
+        "mean_return_difference": 0.0,
+        "paired_scenario_bootstrap_95pct": [
+          0.0,
+          0.0
+        ]
+      },
+      "reserve_delta": {
+        "mean_return_difference": 0.0,
+        "paired_scenario_bootstrap_95pct": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "bias": 4,
+      "forecast_ppo": {
+        "return": -29.530400867677397,
+        "blackouts": 15.104166666666666,
+        "science": 45.990432465655935
+      },
+      "reserve": {
+        "return": -51.023209389299154,
+        "blackouts": 21.453125,
+        "science": 56.242415610700846
+      },
+      "forecast_ppo_delta": {
+        "mean_return_difference": -3.1768891095287266,
+        "paired_scenario_bootstrap_95pct": [
+          -3.9012082483515966,
+          -2.472687159002655
+        ]
+      },
+      "reserve_delta": {
+        "mean_return_difference": -13.268058640882373,
+        "paired_scenario_bootstrap_95pct": [
+          -14.255149953501919,
+          -12.321561867247027
+        ]
+      }
+    },
+    {
+      "bias": 8,
+      "forecast_ppo": {
+        "return": -33.25515414339801,
+        "blackouts": 16.463541666666668,
+        "science": 49.06255418993533
+      },
+      "reserve": {
+        "return": -57.853349921604,
+        "blackouts": 23.442708333333332,
+        "science": 59.36019174506267
+      },
+      "forecast_ppo_delta": {
+        "mean_return_difference": -6.901642385249336,
+        "paired_scenario_bootstrap_95pct": [
+          -8.055526282819402,
+          -5.768309356148045
+        ]
+      },
+      "reserve_delta": {
+        "mean_return_difference": -20.098199173187215,
+        "paired_scenario_bootstrap_95pct": [
+          -21.265337539852286,
+          -18.95101528217395
+        ]
+      }
+    },
+    {
+      "bias": 12,
+      "forecast_ppo": {
+        "return": -37.8075837848915,
+        "blackouts": 17.927083333333332,
+        "science": 51.827832881775166
+      },
+      "reserve": {
+        "return": -57.853349921604,
+        "blackouts": 23.442708333333332,
+        "science": 59.36019174506267
+      },
+      "forecast_ppo_delta": {
+        "mean_return_difference": -11.45407202674283,
+        "paired_scenario_bootstrap_95pct": [
+          -12.765182747246907,
+          -10.226457689071282
+        ]
+      },
+      "reserve_delta": {
+        "mean_return_difference": -20.098199173187215,
+        "paired_scenario_bootstrap_95pct": [
+          -21.265337539852286,
+          -18.95101528217395
+        ]
+      }
+    }
+  ]
+}
